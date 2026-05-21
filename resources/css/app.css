@@ -141,3 +141,27 @@
         @apply bg-background text-foreground;
     }
 }
+
+@layer components {
+    .image-uploader-cropper-shell {
+        height: 16rem;
+        max-height: 16rem;
+    }
+
+    .image-uploader-cropper,
+    .image-uploader-cropper .advanced-cropper-wrapper,
+    .image-uploader-cropper .advanced-cropper-canvas {
+        height: 16rem !important;
+        max-height: 16rem !important;
+        overflow: hidden !important;
+    }
+
+    .image-uploader-cropper .advanced-cropper-stencil {
+        border-radius: 0.5rem;
+    }
+
+    .image-uploader-cropper .advanced-cropper-line,
+    .image-uploader-cropper .advanced-cropper-handler {
+        @apply border-primary/80 bg-primary;
+    }
+}
